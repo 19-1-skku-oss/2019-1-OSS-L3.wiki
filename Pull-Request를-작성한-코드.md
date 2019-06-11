@@ -1,6 +1,6 @@
-원본 Repository에 PR이 된 코드들입니다.
+원본 Repository에 PR을 작성한 코드들입니다.
 팀 레포지트리에는 이전 버전들의 역사가 전부 없는 상태로 코드들이 존재하므로 이 저장소에서 바로 PR을 날리면 안됩니다.
-따라서 개인 계정으로 원 Repository를 fork한 뒤, 코드를 작성하여 Pull Request를 하였습니다.
+따라서 개인 계정으로 원 Repository를 Fork한 뒤, 코드를 작성하여 Pull Request를 하였습니다.
 
 Pull Request를 작성한 코드들은 다음과 같습니다.
 
