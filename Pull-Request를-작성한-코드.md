@@ -5,7 +5,7 @@
 Pull Request를 작성한 코드들은 다음과 같습니다.
 
 * 버그 수정
-  * [am과 pm을 제대로 파싱하지 못하던 문제 수정](https://github.com/gunthercox/ChatterBot/pull/1743)
+  * [am과 pm을 제대로 파싱하지 못하던 문제 수정](https://github.com/gunthercox/ChatterBot/pull/1743) '''Merged'''
   * [can_process 함수가 제대로 동작하도록 수정](https://github.com/gunthercox/ChatterBot/pull/1740)
 
 해당 항목들은 원 Repository에 bug Label을 달고 있었던 issue들입니다.
