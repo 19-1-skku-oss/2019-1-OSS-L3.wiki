@@ -16,6 +16,6 @@ Pull Request를 작성한 코드들은 다음과 같습니다.
 원 개발자가 관심을 보였던 기능이라 Pull Request를 작성하였습니다.
 
 * 학습 데이터 추가
-  * [한국어 번역 데이터 추가](https://github.com/gunthercox/chatterbot-corpus/pull/136)
+  * [한국어 번역 데이터 추가](https://github.com/gunthercox/chatterbot-corpus/pull/136) **Merged**
 
 해당 데이터는 원래 다른 Repository에 있었던 데이터라 해당 Repo에 Pull Request를 작성하였습니다.
