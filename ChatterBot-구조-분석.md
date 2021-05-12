@@ -3,7 +3,7 @@
 ## 최상위 폴더
 
 - **[install.sh](https://github.com/19-1-skku-oss/2019-1-OSS-L3/blob/master/install.sh)**
-  개발 환경을 자동으로 구축하도록 도와주는 Shell Script입니다. [minjae1025(박민재)](https://github.com/minjae1025)에 의해 작성되었습니다.
+  개발 환경을 자동으로 구축하도록 도와주는 Shell Script입니다. [jcH0QUb0BefrKxCNnCq4(###)](https://github.com/jcH0QUb0BefrKxCNnCq4)에 의해 작성되었습니다.
   자세한 사항은 **설치 스크립트 소개** 페이지를 확인하십시오.
 
 - **[test.py](https://github.com/19-1-skku-oss/2019-1-OSS-L3/blob/master/test.py)**
